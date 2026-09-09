@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Privacy Policy — إحكي بسرعة (Ehki Bseraa)</title>
+<title>Support &amp; Privacy — إحكي بسرعة (Ehki Bseraa)</title>
+<meta name="description" content="Support, help and privacy policy for إحكي بسرعة (Ehki Bseraa) — a two-player party riddle game.">
 <style>
   :root {
     --ink: #1e2a3a;
@@ -12,6 +13,7 @@
     --panel: #ffffff;
     --line: #d8e3f3;
     --accent: #2456d9;
+    --soft: #eef3fc;
   }
   * { box-sizing: border-box; }
   body {
@@ -26,24 +28,78 @@
     margin: 0 auto;
     padding: 48px 24px 80px;
   }
-  header { margin-bottom: 36px; }
+  header { margin-bottom: 22px; }
   header h1 { font-size: 28px; margin: 0 0 6px; }
   header p.sub { color: var(--dim); margin: 0; font-size: 14px; }
+
+  nav { margin: 0 0 28px; display: flex; gap: 10px; flex-wrap: wrap; }
+  nav a {
+    display: inline-block;
+    padding: 7px 15px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 600;
+  }
+
   .card {
     background: var(--panel);
     border: 1px solid var(--line);
     border-radius: 14px;
     padding: 28px 30px;
     box-shadow: 0 6px 22px rgba(30, 42, 58, 0.06);
+    margin-bottom: 26px;
+  }
+  .card > h2.section {
+    font-size: 22px;
+    margin: 0 0 4px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--line);
   }
   h2 { font-size: 18px; margin: 32px 0 10px; color: var(--ink); }
-  h2:first-child { margin-top: 0; }
+  h3 { font-size: 15px; margin: 22px 0 4px; color: var(--ink); }
   p, li { color: var(--dim); font-size: 15px; }
   ul { padding-left: 20px; margin: 8px 0; }
   li { margin-bottom: 6px; }
   a { color: var(--accent); text-decoration: none; }
   a:hover { text-decoration: underline; }
   strong { color: var(--ink); }
+
+  .steps { counter-reset: step; list-style: none; padding: 0; margin: 12px 0 0; }
+  .steps li {
+    counter-increment: step;
+    position: relative;
+    padding-left: 40px;
+    margin-bottom: 12px;
+  }
+  .steps li::before {
+    content: counter(step);
+    position: absolute;
+    left: 0;
+    top: 1px;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--soft);
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .contact {
+    background: var(--soft);
+    border-radius: 12px;
+    padding: 18px 22px;
+    margin-top: 24px;
+  }
+  .contact p { margin: 6px 0; }
+  .contact .big { font-size: 17px; color: var(--ink); font-weight: 600; }
+
+  .ar { direction: rtl; text-align: right; }
   .updated { margin-top: 28px; font-size: 13px; color: var(--dim); }
   footer { text-align: center; margin-top: 32px; font-size: 13px; color: var(--dim); }
 </style>
@@ -51,12 +107,69 @@
 <body>
 <div class="wrap">
   <header>
-    <h1>Privacy Policy</h1>
-    <p class="sub">إحكي بسرعة (Ehki Bseraa) — a two-player party riddle game</p>
+    <h1>إحكي بسرعة — Ehki Bseraa</h1>
+    <p class="sub">A two-player party riddle game · Support &amp; Privacy Policy</p>
   </header>
 
-  <div class="card">
-    <p>This Privacy Policy explains what information إحكي بسرعة ("the App", "we", "us") collects, how it's used, and the choices you have. By using the App, you agree to this policy.</p>
+  <nav>
+    <a href="#support">Support</a>
+    <a href="#how">How to play</a>
+    <a href="#faq">Common questions</a>
+    <a href="#contact">Contact</a>
+    <a href="#privacy">Privacy Policy</a>
+  </nav>
+
+  <!-- ===================== SUPPORT ===================== -->
+  <div class="card" id="support">
+    <h2 class="section">Support</h2>
+
+    <h2>About the game</h2>
+    <p><strong>إحكي بسرعة (Ehki Bseraa)</strong> is a cooperative riddle game for <strong>two players on two phones</strong>. One player opens the riddle and sees the puzzles — lights, buttons, symbols, mazes, lasers and more. The other opens the manual and sees the rules, but not the puzzles. Neither player may look at the other's screen. You have five minutes and three mistakes.</p>
+    <p class="ar">لعبة ألغاز تعاونية للاعبَين على هاتفين. أحدكما يرى الألغاز، والآخر يقرأ الدليل — ولا يرى أيٌّ منكما شاشة الآخر. خمس دقائق، وثلاثة أخطاء فقط.</p>
+
+    <h2 id="how">How to play</h2>
+    <ol class="steps">
+      <li>Open the game on <strong>two phones</strong>. On one, tap <em>Riddle</em>; on the other, tap <em>Manual</em>.</li>
+      <li>The riddle player <strong>describes out loud</strong> exactly what they see. The manual player finds the matching rule.</li>
+      <li>The manual player says the correct action. Solve every puzzle before the timer runs out — three wrong actions end the level.</li>
+    </ol>
+
+    <h2 id="faq">Common questions</h2>
+
+    <h3>I purchased Premium but ads are still showing.</h3>
+    <p>Open the <strong>Premium</strong> screen and tap <strong>Restore Purchases (استعادة الشراء)</strong>. This re-checks your purchase with the App Store and removes ads again. It is the same fix after reinstalling the app or switching to a new phone — just make sure you are signed in with the same Apple ID you bought with.</p>
+
+    <h3>Do I need to pay again on a new phone?</h3>
+    <p>No. The Premium upgrade is a one-time purchase tied to your Apple ID. Install the app, open the Premium screen and tap <strong>Restore Purchases</strong>.</p>
+
+    <h3>My progress disappeared.</h3>
+    <p>Progress is saved on your device only, not on our servers, so uninstalling the app erases it and it cannot be recovered. Your Premium purchase is not affected — restore it as described above.</p>
+
+    <h3>Can we play on a single phone?</h3>
+    <p>No. The whole point is that each player sees only half the information, so two devices are required.</p>
+
+    <h3>Does the game need an internet connection?</h3>
+    <p>Playing does not — all puzzles and the manual work offline. A connection is only needed to load ads. With Premium there are no ads at all.</p>
+
+    <h3>Levels 51–100 are locked.</h3>
+    <p>Those levels are marked <em>coming soon</em> and will be added in a future update. Levels 1–50 are the complete current game and unlock one after another as you clear them.</p>
+
+    <h3>I found a bug, or a manual rule seems wrong.</h3>
+    <p>Please email us with the level number and what you saw on screen — a screenshot helps a lot. These reports are genuinely useful and we fix them quickly.</p>
+
+    <div class="contact" id="contact">
+      <p class="big">Contact us</p>
+      <p>Email: <a href="mailto:younesdevelopment@gmail.com">younesdevelopment@gmail.com</a></p>
+      <p>Instagram: <a href="https://www.instagram.com/younes_development" target="_blank" rel="noopener">@younes_development</a></p>
+      <p>We reply to every message, usually within 48 hours. Support is available in <strong>Arabic and English</strong>.</p>
+    </div>
+  </div>
+
+  <!-- ===================== PRIVACY ===================== -->
+  <div class="card" id="privacy">
+    <h2 class="section">Privacy Policy</h2>
+
+    <p>This Privacy Policy explains what information إحكي بسرعة ("the App", "we", "us") collects, how it is used, and the choices you have. By using the App, you agree to this policy.</p>
 
     <h2>Information We Do Not Collect</h2>
     <p>The App does not require an account, login, or sign-up of any kind, and we do not collect your name, email address, phone number, or any other personally identifying information through normal use of the App.</p>
@@ -64,32 +177,34 @@
     <h2>Information Stored On Your Device</h2>
     <p>To make the App work, a small amount of information is saved locally on your own device only — it is never transmitted to us or to any server we operate:</p>
     <ul>
-      <li>Your level progress and which levels are unlocked</li>
+      <li>Which levels you have unlocked and which you have cleared</li>
       <li>Your best completion times</li>
       <li>Your selected app language</li>
-      <li>Whether you've purchased the Premium upgrade</li>
+      <li>Whether you have purchased the Premium (ad-free) upgrade</li>
     </ul>
     <p>This data stays on your device and is removed automatically if you uninstall the App.</p>
 
     <h2>Advertising</h2>
-    <p>The App shows interstitial ads served through <strong>Google AdMob</strong>. To serve and measure ads, Google's AdMob SDK may collect information such as your device's advertising identifier, general (non-precise) location derived from your IP address, and how you interact with ads. We do not control this data collection directly — it's handled by Google under its own privacy policy, which we encourage you to review: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.</p>
+    <p>Unless you purchase the Premium upgrade, the App shows ads served through <strong>Google AdMob</strong> in three forms: small banners on the menu screens, full-screen ads between levels, and optional rewarded ads you may choose to watch to continue after losing a level. Rewarded ads are never forced — you can always decline.</p>
+    <p>To serve and measure ads, Google's AdMob SDK may collect information such as your device's advertising identifier, general (non-precise) location derived from your IP address, and how you interact with ads. We do not control this data collection directly — it is handled by Google under its own privacy policy, which we encourage you to review: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.</p>
     <p>You can limit ad personalization at any time from your device's own settings (e.g. Settings → Privacy → Ads on Android, or Settings → Privacy &amp; Security → Apple Advertising on iOS).</p>
 
     <h2>In-App Purchases</h2>
-    <p>The App offers an optional one-time Premium purchase. Purchases are processed entirely by Google Play or the Apple App Store — we never see or store your payment details (card numbers, billing address, etc.). We only receive confirmation of whether a purchase was completed, so the App can unlock Premium content.</p>
+    <p>The App offers a single optional one-time purchase, <strong>Premium</strong>, which permanently removes all advertising. It does not unlock levels or gameplay — the full game is available for free. Purchases are processed entirely by the Apple App Store or Google Play — we never see or store your payment details (card numbers, billing address, etc.). We only receive confirmation of whether a purchase was completed, so the App can turn ads off. Restoring a previous purchase asks the store whether your account already owns it; no personal data reaches us in the process.</p>
 
     <h2>Children's Privacy</h2>
-    <p>The App is not directed at children under 13, and we do not knowingly collect personal information from children. If you believe a child has provided us information (for example, through the contact email below), please contact us and we'll remove it.</p>
+    <p>The App is not directed at children under 13, and we do not knowingly collect personal information from children. If you believe a child has provided us information (for example, through the contact email below), please contact us and we will remove it.</p>
 
     <h2>If You Contact Us</h2>
-    <p>If you email us for support or to report a bug, we'll receive whatever information you choose to include in that email (such as your email address and message) purely to respond to you. We don't use it for any other purpose.</p>
+    <p>If you email us for support or to report a bug, we will receive whatever information you choose to include in that email (such as your email address and message) purely to respond to you. We do not use it for any other purpose.</p>
 
     <h2>Data Security</h2>
-    <p>Since almost all app data lives locally on your own device rather than on a server we control, there's no central database of user data for us to secure or that could be exposed in a breach on our end. Data handled by Google AdMob is secured under Google's own practices.</p>
+    <p>Since almost all app data lives locally on your own device rather than on a server we control, there is no central database of user data for us to secure or that could be exposed in a breach on our end. Data handled by Google AdMob is secured under Google's own practices.</p>
 
     <h2>Your Choices</h2>
     <ul>
       <li>Uninstalling the App removes all locally stored data described above.</li>
+      <li>Purchasing Premium removes all advertising, and with it the ad-related data collection described above.</li>
       <li>You can limit ad personalization from your device's settings, as described above.</li>
       <li>You can contact us at any time with questions or requests about your data.</li>
     </ul>
@@ -100,7 +215,7 @@
     <h2>Contact Us</h2>
     <p>Questions about this policy? Reach us at <a href="mailto:younesdevelopment@gmail.com">younesdevelopment@gmail.com</a> or on Instagram <a href="https://www.instagram.com/younes_development" target="_blank" rel="noopener">@younes_development</a>.</p>
 
-    <p class="updated">Effective date: August 14, 2026</p>
+    <p class="updated">Effective date: August 14, 2026 · Last updated: September 9, 2026</p>
   </div>
 
   <footer>إحكي بسرعة (Ehki Bseraa)</footer>
